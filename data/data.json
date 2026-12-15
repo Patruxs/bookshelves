@@ -1912,5 +1912,27 @@
     "format": "pdf",
     "description": "Modern software teams frequently struggle with unpredictable complexity, shifting requirements, organizational bottlenecks, and recurring architectural failures that seem to defy purely technical solutions. Without a solid understanding of the timeless principles governing how software systems and engineering organizations actually behave, developers and leaders risk repeating the same costly mistakes across every project lifecycle.\n\nIn Laws of Software Engineering, Dr. Milan Milanović distills decades of industry wisdom into a comprehensive guide to the fundamental laws, principles, and mental models that shape software development. Drawing from classic computer science observations—such as Conway's Law, Brooks's Law, Goodhart's Law, and Hyrum's Law—alongside practical engineering leadership experience, the book bridges the gap between theoretical maxims and real-world decision-making in system design, team topology, and project delivery.\n\n• Master foundational software engineering laws, heuristics, and mental models that govern complex socio-technical systems.\n• Explore how organizational structure, communication pathways, and incentives directly shape software architecture and delivery outcomes.\n• Learn to anticipate project estimation pitfalls, technical debt accumulation, and scaling bottlenecks before they derail execution.\n• Implement pragmatic architectural and management trade-offs grounded in proven industry experience rather than hype.\n• Build resilient engineering teams and sustainable software systems that adapt gracefully to continuous change.",
     "download_url": "https://github.com/Patruxs/bookshelves/releases/download/storage-v1/Laws_of_Software_Engineering.pdf"
+  },
+  {
+    "id": "e1256f13c93e",
+    "title": "Unit_Testing_Tips",
+    "category": "Software Engineering",
+    "topic": "Software Architecture and Design",
+    "file_path": "Books/2_Software_Engineering/Software_Architecture_and_Design/Unit_Testing_Tips.epub",
+    "cover": "assets/covers/Unit_Testing_Tips.webp",
+    "format": "epub",
+    "description": "Most developers learn to write unit tests by trial and error, ending up with brittle suites that break on every refactor, mock everything in sight, and chase 100% coverage without actually catching bugs.\n\nUnit Testing Tips (Unit Testing cho người đi làm) by Nguyen The Huy is a practical, pattern-driven guide for working engineers. Each technique, from test doubles and the AAA pattern to Object Mother, Builder and Humble Object, is shown side by side in PHP and Java, alongside a comparison of the Classical (Detroit) and Mockist (London) schools and a catalog of common anti-patterns.\n\n• Master test doubles and the real difference between mocks and stubs\n• Apply AAA, Object Mother, Builder, Humble Object and Parameterized Test patterns\n• Compare Classical and Mockist schools and state, interaction and behavior-based testing styles\n• Avoid anti-patterns such as testing private methods, mocking concrete classes and time as a volatile dependency\n• Learn why mutation testing reveals more than 100% code coverage",
+    "download_url": "https://github.com/Patruxs/bookshelves/releases/download/storage-v1/Unit_Testing_Tips.epub"
+  },
+  {
+    "id": "240c83e2b037",
+    "title": "Unit_Testing_Tips",
+    "category": "Software Engineering",
+    "topic": "Software Architecture and Design",
+    "file_path": "Books/2_Software_Engineering/Software_Architecture_and_Design/Unit_Testing_Tips.pdf",
+    "cover": "assets/covers/Unit_Testing_Tips.webp",
+    "format": "pdf",
+    "description": "Most developers learn to write unit tests by trial and error, ending up with brittle suites that break on every refactor, mock everything in sight, and chase 100% coverage without actually catching bugs.\n\nUnit Testing Tips (Unit Testing cho người đi làm) by Nguyen The Huy is a practical, pattern-driven guide for working engineers. Each technique, from test doubles and the AAA pattern to Object Mother, Builder and Humble Object, is shown side by side in PHP and Java, alongside a comparison of the Classical (Detroit) and Mockist (London) schools and a catalog of common anti-patterns.\n\n• Master test doubles and the real difference between mocks and stubs\n• Apply AAA, Object Mother, Builder, Humble Object and Parameterized Test patterns\n• Compare Classical and Mockist schools and state, interaction and behavior-based testing styles\n• Avoid anti-patterns such as testing private methods, mocking concrete classes and time as a volatile dependency\n• Learn why mutation testing reveals more than 100% code coverage",
+    "download_url": "https://github.com/Patruxs/bookshelves/releases/download/storage-v1/Unit_Testing_Tips.pdf"
   }
 ]

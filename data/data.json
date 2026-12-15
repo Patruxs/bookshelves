@@ -561,17 +561,6 @@
     "download_url": "https://github.com/Patruxs/bookshelves/releases/download/storage-v1/Web_Scraping_With_Python.pdf"
   },
   {
-    "id": "9269763f0cb8",
-    "title": "MLCoBanVuHuuTiep",
-    "category": "Computer Science Fundamentals",
-    "topic": "Machine Learning",
-    "file_path": "Books/1_Computer_Science_Fundamentals/Machine_Learning/MLCoBanVuHuuTiep.pdf",
-    "cover": "assets/covers/MLCoBanVuHuuTiep.webp",
-    "format": "pdf",
-    "description": "Trí tuệ nhân tạo và học máy đang trở thành công nghệ cốt lõi trong nhiều lĩnh vực, nhưng việc nắm bắt vững nền tảng toán học và thuật toán cốt lõi thường là rào cản lớn đối với nhiều người mới bắt đầu.\n\nCuốn sách \"Machine Learning Cơ Bản\" của tác giả Vũ Hữu Tiệp là tài liệu kinh điển bằng tiếng Việt. Sách giúp người đọc xây dựng nền tảng tư duy vững chắc về học máy thông qua cách diễn đạt trực quan, dễ hiểu đi kèm với cơ sở toán học và mã nguồn Python thực hành.\n\n• Trình bày các khái niệm từ cơ bản đến nâng cao của Machine Learning.\n• Giải thích chi tiết các thuật toán phổ biến: Linear Regression, Logistic Regression, SVM, K-Means Clustering...\n• Cung cấp nền tảng toán học cần thiết gồm Đại số tuyến tính, Giải tích và Xác suất thống kê.\n• Minh họa trực quan qua code thực hành bằng Python.\n• Giúp xây dựng tư duy toán học thay vì chỉ biết cách sử dụng thư viện có sẵn.",
-    "download_url": "https://github.com/Patruxs/bookshelves/releases/download/storage-v1/Machine_Learning_co_ban.pdf"
-  },
-  {
     "id": "460cd643b663",
     "title": "20_Years_of_Linux_Experience_in_20Minutes",
     "category": "Computer Science Fundamentals",
@@ -1989,5 +1978,16 @@
     "format": "pdf",
     "description": "Khi mô hình ngôn ngữ lớn đọc được toàn bộ codebase, tự chạy lệnh và tự kiểm tra kết quả, trọng tâm công việc của kỹ sư phần mềm chuyển từ gõ cú pháp sang lập kế hoạch, thiết kế bối cảnh, dựng vòng phản hồi và vận hành hệ thống sinh mã ở quy mô lớn.\n\nGiáo trình Kỹ nghệ phần mềm agentic hợp nhất bốn giai đoạn thực hành phát triển phần mềm cùng AI thành bốn chương: lập trình AI có nguyên tắc, agentic chiến thuật và hệ đa agent, nhà máy phần mềm nhỏ, và kỹ nghệ agentic vô hạn. Cuốn sách đi từ chế độ In-the-Loop đến Near-the-Loop và Out-of-the-Loop, hướng tới hệ thống Living Software tự vận hành 24/7.\n\n• Nắm vững Big Three Bullseye, Spec Document và Director Pattern trong lập trình AI\n• Áp dụng 8 chiến thuật TAC, khung PITER và Zero Touch Engineering\n• Xây dựng nhà máy phần mềm nhỏ với Small Agent Teams và Meta Factory\n• Triển khai Infinite Agentic Loop, Tokenomics và Infinite Cyber Defense\n• Khám phá tầng Meta-2 và cách hệ thống tự cải tiến trong thực tế",
     "download_url": "https://github.com/Patruxs/bookshelves/releases/download/storage-v1/ky_nghe_phan_mem_agentic.pdf"
+  },
+  {
+    "id": "5c0e41506a41",
+    "title": "Machine_Learning_co_ban",
+    "category": "Computer Science Fundamentals",
+    "topic": "Machine Learning",
+    "file_path": "Books/1_Computer_Science_Fundamentals/Machine_Learning/Machine_Learning_co_ban.pdf",
+    "cover": "assets/covers/Machine_Learning_co_ban.webp",
+    "format": "pdf",
+    "description": "Trí tuệ nhân tạo và học máy đang trở thành công nghệ cốt lõi trong nhiều lĩnh vực, nhưng việc nắm bắt vững nền tảng toán học và thuật toán cốt lõi thường là rào cản lớn đối với nhiều người mới bắt đầu.\n\nCuốn sách \"Machine Learning Cơ Bản\" của tác giả Vũ Hữu Tiệp là tài liệu kinh điển bằng tiếng Việt. Sách giúp người đọc xây dựng nền tảng tư duy vững chắc về học máy thông qua cách diễn đạt trực quan, dễ hiểu đi kèm với cơ sở toán học và mã nguồn Python thực hành.\n\n• Trình bày các khái niệm từ cơ bản đến nâng cao của Machine Learning.\n• Giải thích chi tiết các thuật toán phổ biến: Linear Regression, Logistic Regression, SVM, K-Means Clustering...\n• Cung cấp nền tảng toán học cần thiết gồm Đại số tuyến tính, Giải tích và Xác suất thống kê.\n• Minh họa trực quan qua code thực hành bằng Python.\n• Giúp xây dựng tư duy toán học thay vì chỉ biết cách sử dụng thư viện có sẵn.",
+    "download_url": "https://github.com/Patruxs/bookshelves/releases/download/storage-v1/Machine_Learning_co_ban.pdf"
   }
 ]

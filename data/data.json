@@ -1934,5 +1934,60 @@
     "format": "pdf",
     "description": "Most developers learn to write unit tests by trial and error, ending up with brittle suites that break on every refactor, mock everything in sight, and chase 100% coverage without actually catching bugs.\n\nUnit Testing Tips (Unit Testing cho người đi làm) by Nguyen The Huy is a practical, pattern-driven guide for working engineers. Each technique, from test doubles and the AAA pattern to Object Mother, Builder and Humble Object, is shown side by side in PHP and Java, alongside a comparison of the Classical (Detroit) and Mockist (London) schools and a catalog of common anti-patterns.\n\n• Master test doubles and the real difference between mocks and stubs\n• Apply AAA, Object Mother, Builder, Humble Object and Parameterized Test patterns\n• Compare Classical and Mockist schools and state, interaction and behavior-based testing styles\n• Avoid anti-patterns such as testing private methods, mocking concrete classes and time as a volatile dependency\n• Learn why mutation testing reveals more than 100% code coverage",
     "download_url": "https://github.com/Patruxs/bookshelves/releases/download/storage-v1/Unit_Testing_Tips.pdf"
+  },
+  {
+    "id": "344381f79192",
+    "title": "01_Principled_AI_Coding",
+    "category": "Software Engineering",
+    "topic": "Artificial Intelligence",
+    "file_path": "Books/2_Software_Engineering/Artificial_Intelligence/01_Principled_AI_Coding.pdf",
+    "cover": "assets/covers/01_Principled_AI_Coding.webp",
+    "format": "pdf",
+    "description": "AI tools and models change every month, so tricks tied to a single assistant quickly go stale. Engineers need durable principles that move them from typing every line themselves to directing compute and reviewing what the AI produces.\n\nThis Vietnamese-language course guide, the first of a four-part AI Coding & Agentic Engineering series, is compiled from the 8 lectures of IndyDevDan's Principled AI Coding course (PAICC-1 to PAICC-8). It walks through eight core principles, from KISS and the Big Three Bullseye (context, model, prompt) to spec-based coding, AI Developer Workflows and the Director Pattern, backed by frames extracted from the original videos.\n\n• Master the Big Three Bullseye of context, model and prompt\n• Learn to write information-rich prompts using high-signal keywords\n• Build spec documents that drive reliable multi-file AI edits\n• Implement AI Developer Workflows (ADWs) and the Director Pattern to close the loop\n• Explore common AI coding pitfalls and how to avoid them",
+    "download_url": "https://github.com/Patruxs/bookshelves/releases/download/storage-v1/01_Principled_AI_Coding.pdf"
+  },
+  {
+    "id": "792878d77800",
+    "title": "02_Tactical_Agentic_Coding",
+    "category": "Software Engineering",
+    "topic": "Artificial Intelligence",
+    "file_path": "Books/2_Software_Engineering/Artificial_Intelligence/02_Tactical_Agentic_Coding.pdf",
+    "cover": "assets/covers/02_Tactical_Agentic_Coding.webp",
+    "format": "pdf",
+    "description": "Prompting an assistant one request at a time keeps the engineer stuck in the loop. Moving to agentic coding means letting agents plan, build, test and ship on their own, which requires new tactics, templates and feedback loops.\n\nThis Vietnamese-language course guide, the second of a four-part AI Coding & Agentic Engineering series, is compiled from 10 lectures of IndyDevDan's Tactical Agentic Coding course. It covers the 8 core TAC tactics, the 12 leverage points of agentic coding, the PITER framework, Zero Touch Engineering, the R&D framework for context windows and 7 levels of agentic prompt formats.\n\n• Master the 8 tactics of Tactical Agentic Coding and the 12 leverage points\n• Build AFK agents with the PITER framework that run outside the loop\n• Implement feedback loops so agents verify their own work\n• Learn to manage the context window with the R&D framework\n• Explore Zero Touch Engineering and how to build an agentic layer for a codebase",
+    "download_url": "https://github.com/Patruxs/bookshelves/releases/download/storage-v1/02_Tactical_Agentic_Coding.pdf"
+  },
+  {
+    "id": "35237bd7bd9c",
+    "title": "03_Tiny_Software_Factories",
+    "category": "Software Engineering",
+    "topic": "Artificial Intelligence",
+    "file_path": "Books/2_Software_Engineering/Artificial_Intelligence/03_Tiny_Software_Factories.pdf",
+    "cover": "assets/covers/03_Tiny_Software_Factories.webp",
+    "format": "pdf",
+    "description": "Full-scale agentic systems take time to design, yet many teams want a proactive agent solving a recurring problem today. The challenge is getting from human-in-the-loop terminal work to agents running 24/7 as fast as possible.\n\nThis Vietnamese-language course guide, the third of a four-part AI Coding & Agentic Engineering series, is compiled from the 4 lectures of the Tiny Software Factories crash course. It presents a four-level factory model, from a single-agent Level 1 factory through Liquid Software and Small Agent Teams to the Level 4 Meta Factory, and openly discusses the trade-offs it makes for speed.\n\n• Learn the difference between an Empty Factory template and a Running Factory\n• Build Level 1 and Level 2 factories with cron prompts and durable sandboxes\n• Implement Small Agent Teams (SATs) for multi-agent coordination\n• Explore the Meta Factory and backporting improvements across factories\n• Master the decision matrix for when to use, and not use, a tiny software factory",
+    "download_url": "https://github.com/Patruxs/bookshelves/releases/download/storage-v1/03_Tiny_Software_Factories.pdf"
+  },
+  {
+    "id": "8d06661ac1a8",
+    "title": "04_IA3_CORE",
+    "category": "Software Engineering",
+    "topic": "Artificial Intelligence",
+    "file_path": "Books/2_Software_Engineering/Artificial_Intelligence/04_IA3_CORE.pdf",
+    "cover": "assets/covers/04_IA3_CORE.webp",
+    "format": "pdf",
+    "description": "Once agents can code, the human becomes the final bottleneck. The next step is Living Software: systems that run, verify, defend and improve themselves around the clock while their engineers are away.\n\nThis Vietnamese-language course guide, the fourth of a four-part AI Coding & Agentic Engineering series, is compiled from the 8 lectures of IndyDevDan's Infinite Agentic Engineering IA3 CORE course. It is organized around 8 core beliefs (BOELS), covering the Core Four, the agentic composition chain, the Infinite Agentic Loop, encoding taste into agents, tokenomics, infinite cyber defense and the Meta-2 layer for practical recursive self-improvement.\n\n• Master the 8 BOELS beliefs behind Infinite Agentic Engineering\n• Build an Infinite Agentic Loop with an orchestrator-worker architecture\n• Implement agents with taste by encoding expertise, product vision and terminology\n• Learn to cut agent costs through tokenomics\n• Explore verify-by-compute defense, agent swarms and the Meta-2 layer",
+    "download_url": "https://github.com/Patruxs/bookshelves/releases/download/storage-v1/04_IA3_CORE.pdf"
+  },
+  {
+    "id": "2e9ddfaeca4b",
+    "title": "ky_nghe_phan_mem_agentic",
+    "category": "Software Engineering",
+    "topic": "Artificial Intelligence",
+    "file_path": "Books/2_Software_Engineering/Artificial_Intelligence/ky_nghe_phan_mem_agentic.pdf",
+    "cover": "assets/covers/ky_nghe_phan_mem_agentic.webp",
+    "format": "pdf",
+    "description": "Khi mô hình ngôn ngữ lớn đọc được toàn bộ codebase, tự chạy lệnh và tự kiểm tra kết quả, trọng tâm công việc của kỹ sư phần mềm chuyển từ gõ cú pháp sang lập kế hoạch, thiết kế bối cảnh, dựng vòng phản hồi và vận hành hệ thống sinh mã ở quy mô lớn.\n\nGiáo trình Kỹ nghệ phần mềm agentic hợp nhất bốn giai đoạn thực hành phát triển phần mềm cùng AI thành bốn chương: lập trình AI có nguyên tắc, agentic chiến thuật và hệ đa agent, nhà máy phần mềm nhỏ, và kỹ nghệ agentic vô hạn. Cuốn sách đi từ chế độ In-the-Loop đến Near-the-Loop và Out-of-the-Loop, hướng tới hệ thống Living Software tự vận hành 24/7.\n\n• Nắm vững Big Three Bullseye, Spec Document và Director Pattern trong lập trình AI\n• Áp dụng 8 chiến thuật TAC, khung PITER và Zero Touch Engineering\n• Xây dựng nhà máy phần mềm nhỏ với Small Agent Teams và Meta Factory\n• Triển khai Infinite Agentic Loop, Tokenomics và Infinite Cyber Defense\n• Khám phá tầng Meta-2 và cách hệ thống tự cải tiến trong thực tế",
+    "download_url": "https://github.com/Patruxs/bookshelves/releases/download/storage-v1/ky_nghe_phan_mem_agentic.pdf"
   }
 ]

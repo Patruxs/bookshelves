@@ -25,7 +25,9 @@ import { RankList } from "../components/RankList";
 import { sameCategoryBooks, sameTopicBooks } from "../lib/data";
 import { useDocumentTitle, useIsDesktop } from "../lib/hooks";
 import { useLibrary } from "../lib/library";
-import { browsePath, viewerUrl } from "../lib/routes";
+import { assetName, isReaderAvailable } from "../lib/reader";
+import { loadReadingPosition } from "../lib/readingProgress";
+import { browsePath, readerPath, viewerUrl } from "../lib/routes";
 import { formatLabel, topicLeaf } from "../lib/text";
 import type { Book } from "../lib/types";
 import "./book.css";
@@ -115,6 +117,7 @@ interface BookDetailProps {
 function BookDetail({ book, books }: BookDetailProps) {
   const toast = useToast();
   const isDesktop = useIsDesktop();
+  const read = useMemo(() => readAction(book), [book]);
   const sameTopic = useMemo(() => sameTopicBooks(book, books).slice(0, 5), [book, books]);
   const sameCategory = useMemo(() => sameCategoryBooks(book, books).slice(0, 5), [book, books]);
   const related = sameTopic.length
@@ -173,7 +176,17 @@ function BookDetail({ book, books }: BookDetailProps) {
             {isDesktop ? (
               <div className="hero-actions">
                 <DownloadAction book={book} />
-                <ReadOnlineButton book={book} />
+                {read ? (
+                  <Button
+                    className="book-action"
+                    label={read.label}
+                    tooltip={read.tooltip}
+                    variant="secondary"
+                    icon={<Icon icon={Eye} />}
+                    href={read.href}
+                    {...read.linkProps}
+                  />
+                ) : null}
                 <Button label="Share" variant="ghost" icon={<Icon icon={Share2} />} onClick={share} />
               </div>
             ) : null}
@@ -249,15 +262,14 @@ function BookDetail({ book, books }: BookDetailProps) {
             <StackItem size="fill">
               <DownloadAction book={book} />
             </StackItem>
-            {book.downloads.pdf ? (
+            {read ? (
               <IconButton
-                label="Read online"
-                tooltip="Read online in Google Docs Viewer"
+                label={read.label}
+                tooltip={read.tooltip}
                 variant="secondary"
                 icon={<Icon icon={Eye} />}
-                href={viewerUrl(book.downloads.pdf)}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={read.href}
+                {...read.linkProps}
               />
             ) : null}
             <IconButton label="Share" tooltip="Share" variant="secondary" icon={<Icon icon={Share2} />} onClick={share} />
@@ -325,21 +337,34 @@ function DownloadAction({ book }: { book: Book }) {
   );
 }
 
-function ReadOnlineButton({ book }: { book: Book }) {
+interface ReadAction {
+  href: string;
+  label: string;
+  tooltip: string;
+  linkProps: { target?: string; rel?: string };
+}
+
+function readAction(book: Book): ReadAction | null {
   const pdfUrl = book.downloads.pdf;
   if (!pdfUrl) return null;
-  return (
-    <Button
-      className="book-action"
-      label="Read online"
-      tooltip="Opens in Google Docs Viewer; large files may not load"
-      variant="secondary"
-      icon={<Icon icon={Eye} />}
-      href={viewerUrl(pdfUrl)}
-      target="_blank"
-      rel="noopener noreferrer"
-    />
-  );
+  if (!isReaderAvailable) {
+    return {
+      href: viewerUrl(pdfUrl),
+      label: "Read online",
+      tooltip: "Opens in Google Docs Viewer; large files may not load",
+      linkProps: { target: "_blank", rel: "noopener noreferrer" }
+    };
+  }
+  const position = loadReadingPosition(assetName(pdfUrl));
+  if (position && position.page > 1) {
+    return {
+      href: readerPath(book.id),
+      label: `Continue at page ${position.page}`,
+      tooltip: `You stopped at page ${position.page} of ${position.pages}`,
+      linkProps: {}
+    };
+  }
+  return { href: readerPath(book.id), label: "Read online", tooltip: "Read in the browser", linkProps: {} };
 }
 
 interface DescriptionBlock {

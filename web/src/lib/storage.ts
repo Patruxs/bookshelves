@@ -3,7 +3,8 @@ import { useCallback, useEffect, useState } from "react";
 export const STORAGE_KEYS = {
   theme: "theme",
   recent: "recentIds",
-  view: "browseView"
+  view: "browseView",
+  reading: "readingPositions"
 } as const;
 
 export function readStorage<T>(key: string, fallback: T): T {

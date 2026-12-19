@@ -1,0 +1,8 @@
+name = "bookshelves-reader-proxy"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+RELEASE_BASE = "https://github.com/Patruxs/bookshelves/releases/download/storage-v1"
+ALLOWED_ORIGINS = "https://patruxs.github.io"

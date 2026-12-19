@@ -10,6 +10,7 @@ Personal book library published as a static site at `Patruxs/bookshelves` (GitHu
 | `assets/covers/` | Generated WebP covers |
 | `scripts/` | Python CLI and Textual TUI |
 | `web/` | React 19 + Astryx frontend, built with Vite |
+| `proxy/` | Cloudflare Worker that serves release PDFs to the online reader with CORS |
 | `tests/` | pytest suite (`pytest`, lint with `ruff`) |
 
 ## Workflow
@@ -21,6 +22,15 @@ Personal book library published as a static site at `Patruxs/bookshelves` (GitHu
 5. Commit and push. GitHub Actions builds `web/` and deploys.
 
 Ask the user once before: bulk move or rename, `apply-plan --execute`, real upload, `upload --force`, `upload --hard-reset`, `reset --execute`, git commit or push.
+
+## Online reader
+
+`/read/:id` renders PDFs in the browser with PDF.js and stores the reading position per book in `localStorage` (`readingPositions`, keyed by release asset name).
+
+- GitHub Releases sends no CORS headers, so the reader loads files through `proxy/`. Deploy it with `npx wrangler deploy` inside `proxy/`, then set the repository variable `BOOK_PROXY_URL` to the Worker URL. The build reads it as `VITE_BOOK_PROXY_URL`.
+- Without that variable the "Read online" button falls back to Google Docs Viewer, which cannot remember a position.
+- `npm run dev` proxies release assets itself, so the reader works locally without the Worker.
+- `proxy/wrangler.toml` holds the release base URL and the allowed site origin. Update both if the repo, tag or domain changes.
 
 ## Rules
 

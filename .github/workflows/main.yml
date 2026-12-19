@@ -67,6 +67,8 @@ jobs:
 
       - name: Build web app
         working-directory: web
+        env:
+          VITE_BOOK_PROXY_URL: ${{ vars.BOOK_PROXY_URL }}
         run: npm run build
 
       - name: Set up Python

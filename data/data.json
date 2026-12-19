@@ -1989,5 +1989,27 @@
     "format": "pdf",
     "description": "Trí tuệ nhân tạo và học máy đang trở thành công nghệ cốt lõi trong nhiều lĩnh vực, nhưng việc nắm bắt vững nền tảng toán học và thuật toán cốt lõi thường là rào cản lớn đối với nhiều người mới bắt đầu.\n\nCuốn sách \"Machine Learning Cơ Bản\" của tác giả Vũ Hữu Tiệp là tài liệu kinh điển bằng tiếng Việt. Sách giúp người đọc xây dựng nền tảng tư duy vững chắc về học máy thông qua cách diễn đạt trực quan, dễ hiểu đi kèm với cơ sở toán học và mã nguồn Python thực hành.\n\n• Trình bày các khái niệm từ cơ bản đến nâng cao của Machine Learning.\n• Giải thích chi tiết các thuật toán phổ biến: Linear Regression, Logistic Regression, SVM, K-Means Clustering...\n• Cung cấp nền tảng toán học cần thiết gồm Đại số tuyến tính, Giải tích và Xác suất thống kê.\n• Minh họa trực quan qua code thực hành bằng Python.\n• Giúp xây dựng tư duy toán học thay vì chỉ biết cách sử dụng thư viện có sẵn.",
     "download_url": "https://github.com/Patruxs/bookshelves/releases/download/storage-v1/Machine_Learning_co_ban.pdf"
+  },
+  {
+    "id": "2f78916378dd",
+    "title": "sdlc_for_ai",
+    "category": "Software Engineering",
+    "topic": "Artificial Intelligence",
+    "file_path": "Books/2_Software_Engineering/Artificial_Intelligence/sdlc_for_ai.pdf",
+    "cover": "assets/covers/sdlc_for_ai.webp",
+    "format": "pdf",
+    "description": "Khi coding agent có thể tự đọc codebase, chạy lệnh và kiểm tra kết quả, việc gõ code không còn là nút thắt của vòng đời phát triển. Trọng tâm dịch chuyển về hai đầu: làm rõ điều cần xây, chia nhỏ công việc và kiểm chứng kết quả, đặt ra câu hỏi về cách tổ chức lại toàn bộ quy trình kỹ nghệ phần mềm.\n\nKỹ nghệ phần mềm cùng coding agent là phiên bản mở rộng gồm sáu phần, đi từ một phiên làm việc với agent đơn lẻ đến mô hình nhà máy phần mềm điều phối nhiều agent song song. Mỗi kỹ thuật được dẫn xuất từ ràng buộc của LLM (context window hữu hạn, không trạng thái, không tất định) hoặc từ các nguyên lý kinh điển như tracer bullet, TDD, deep module và ngôn ngữ chung, minh hoạ qua ví dụ xuyên suốt từ một nền tảng học trực tuyến.\n\n• Master context engineering và các cơ chế steering để truyền tri thức dự án cho agent\n• Build môi trường làm việc cho agent với chất lượng codebase, feedback loop kiểm thử và ranh giới an toàn\n• Learn cách lập kế hoạch tính năng qua grill, mô hình hoá miền, ADR, research, prototype, spec và phân rã ticket\n• Implement ba lớp phanh gồm kiểm tra tự động, review tự động và review của người, cùng QA và retro\n• Explore mô hình nhà máy phần mềm với điều phối agent song song và chiến lược áp dụng cho dự án mới lẫn hệ thống cũ",
+    "download_url": "https://github.com/Patruxs/bookshelves/releases/download/storage-v1/sdlc_for_ai.pdf"
+  },
+  {
+    "id": "a89f1a69ccef",
+    "title": "sdlc_for_ai_ban_4",
+    "category": "Software Engineering",
+    "topic": "Artificial Intelligence",
+    "file_path": "Books/2_Software_Engineering/Artificial_Intelligence/sdlc_for_ai_ban_4.pdf",
+    "cover": "assets/covers/sdlc_for_ai_ban_4.webp",
+    "format": "pdf",
+    "description": "Coding agent đang thay đổi cách làm phần mềm: khi mô hình có thể tự viết và kiểm tra code, trách nhiệm của kỹ sư dồn về việc làm rõ yêu cầu, thiết lập ràng buộc và kiểm chứng kết quả. Thay vì phụ thuộc vào một framework đóng gói sẵn, kỹ sư cần hiểu lý do tồn tại của từng mắt xích trong quy trình để tự tinh chỉnh khi dự án và công cụ thay đổi.\n\nSDLC cho kỷ nguyên AI (bản 4) trình bày quy trình phát triển phần mềm cùng coding agent qua ba phần: nền tảng về bản chất LLM và context engineering, môi trường làm việc của agent, và vòng đời 7 giai đoạn từ grill, research, prototype đến implement và review. Tài liệu lấy cảm hứng từ khoá học AI Coding for Real Engineers (aihero.dev) và hướng đến kỹ sư phần mềm, người dẫn dắt kỹ thuật đã có kinh nghiệm.\n\n• Learn bản chất của LLM như một \"đồng nghiệp\" kỳ lạ với context hữu hạn và hành vi không tất định\n• Master context engineering để quản trị tài nguyên khan hiếm nhất của agent\n• Build codebase thân thiện với agent (Agent Experience) cùng feedback loop chất lượng\n• Implement vòng đời 7 giai đoạn: grill, research, prototype, spec, ticket, implement và review\n• Explore cách dùng steering để truyền tri thức dự án cho agent một cách bền vững",
+    "download_url": "https://github.com/Patruxs/bookshelves/releases/download/storage-v1/sdlc_for_ai_ban_4.pdf"
   }
 ]
